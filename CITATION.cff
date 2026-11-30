@@ -17,3 +17,22 @@ authors:
     given-names: Aaron C.
     orcid: "https://orcid.org/0000-0003-3872-0743"
 repository-code: "https://github.com/aaronvincent/loophole"
+preferred-citation:
+  type: article
+  title: "How Effective are Effective Constraints on Sub-GeV Dark Matter?"
+  authors:
+    - family-names: Avis Kozar
+      given-names: Neal P.
+    - family-names: Cappiello
+      given-names: Christopher
+    - family-names: Diamond
+      given-names: Melissa D.
+    - family-names: Vincent
+      given-names: Aaron C.
+  year: 2026
+  month: 11
+  identifiers:
+    - type: other
+      value: "arXiv:2611.35101"
+  doi: "10.48550/arXiv.2611.35101"
+  url: "https://arxiv.org/abs/2611.35101"

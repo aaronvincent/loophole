@@ -4,7 +4,7 @@
 
 # Loophole
 
-Relic abundance and constraints for sub-GeV dark matter χ coupled to light quarks through a scalar, pseudoscalar or axial-vector mediator with a loop-induced photon coupling. This code is a public condensate of the software used to generate the data and figures in Avis Kozar, Cappiello, Diamond & Vincent (arXiv:xxxx.xxxxx), prepared using Claude Opus 5.5. 
+Relic abundance and constraints for sub-GeV dark matter χ coupled to light quarks through a scalar, pseudoscalar or axial-vector mediator with a loop-induced photon coupling. This code is a public condensate of the software used to generate the data and figures in Avis Kozar, Cappiello, Diamond & Vincent, *How Effective are Effective Constraints on Sub-GeV Dark Matter?*, [arXiv:2611.35101](https://arxiv.org/abs/2611.35101) [hep-ph], prepared using Claude Opus 5.5.
 
 ## Which code
 
@@ -176,4 +176,18 @@ References: `test/ref/*.csv`, written by `test/matlab/dump_*.m`.
 
 ## Citation and licence
 
-Cite the accompanying paper (`CITATION.cff`). MIT licence (`LICENSE`). External limits: see `data/README.md`.
+If you use this code, please cite the accompanying paper (also in `CITATION.cff`):
+
+```bibtex
+@article{AvisKozar:2026lzi,
+    author = "Avis Kozar, Neal P. and Cappiello, Christopher and Diamond, Melissa D. and Vincent, Aaron C.",
+    title = "{How Effective are Effective Constraints on Sub-GeV Dark Matter?}",
+    eprint = "2611.35101",
+    archivePrefix = "arXiv",
+    primaryClass = "hep-ph",
+    month = "11",
+    year = "2026"
+}
+```
+
+MIT licence (`LICENSE`). External limits: see `data/README.md`.
